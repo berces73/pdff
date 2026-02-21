@@ -1,0 +1,20 @@
+{
+  "name": "pdf-processor",
+  "version": "4.0.0",
+  "description": "PDF Processor (Ghostscript, LibreOffice, Tesseract)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.500.0",
+    "@aws-sdk/node-http-handler": "^3.500.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

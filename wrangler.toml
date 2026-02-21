@@ -1,0 +1,29 @@
+name = "pdf-platform-worker"
+main = "_worker.js"
+compatibility_date = "2024-01-01"
+
+[[durable_objects.bindings]]
+name = "CREDIT_COUNTER"
+class_name = "CreditCounter"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["CreditCounter"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pdf-platform-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "PDF_R2"
+bucket_name = "pdf-platform-files"
+
+[vars]
+ALLOWED_ORIGIN = "https://yourdomain.com"
+FREE_DAILY_CREDITS = "5"
+PRO_DAILY_CREDITS = "200"
+JOB_TTL_SECONDS = "3600"
+MAX_UPLOAD_MB = "50"
+PROCESSOR_URL = "http://YOUR_PROCESSOR:3001"
+PROCESSOR_SECRET = "REPLACE_WITH_A_SECRET"
